@@ -8,13 +8,13 @@ This project focuses on analyzing employee attrition and performance using the I
 - Microsoft Excel
 - IBM HR Analytics Dataset
 
-## Project Analysis
-1. Age Analysis
-2. Attrition Analysis
-3. Gender Analysis
-4. Job Satisfaction Analysis
-5. Job Analysis
-6. Salary Analysis
+## ## Tableau Worksheets
+1. Total Employees
+2. Attrition Rate
+3. Average Employee Age
+4. Attrition by Gender
+5. Attrition by Age Group
+6. Attrition by Department
 
 ## Project Deliverables
 All project documents and the Tableau workbook are available in the ZIP file uploaded in this repository.
